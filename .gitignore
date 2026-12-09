@@ -1,6 +1,7 @@
-# Repository hanya menyimpan kode sumber dan file project .NET.
+# Repository hanya menyimpan kode sumber dan file project.
 *
 !*/
+# .NET
 !*.cs
 !*.csproj
 !*.sln
@@ -10,10 +11,36 @@
 !*.resx
 !*.props
 !*.targets
+# Database
 !*.sql
+# CodeIgniter 4 (PHP)
+!*.php
+!*.css
+!*.js
+!composer.json
+!composer.lock
+!spark
+!env
+!.htaccess
+!**/writable/**/index.html
+# Laravel
+!artisan
+!.env.example
+!phpunit.xml
+!**/storage/**/.gitignore
+!**/bootstrap/cache/.gitignore
+!**/database/.gitignore
 !/.gitignore
 
-# Artefak build dan riset tetap lokal.
+# Artefak build, dependensi, konfigurasi lokal, dan riset tetap lokal.
 **/bin/
 **/obj/
+**/vendor/
+**/writable/cache/*
+**/writable/logs/*
+**/writable/session/*
+**/writable/debugbar/*
+**/writable/uploads/*
+!**/writable/*/index.html
+**/public/uploads/
 /research/

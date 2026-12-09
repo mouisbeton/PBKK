@@ -16,4 +16,8 @@
     <Project Path="pertemuan-5/StudentManagement.Wpf/StudentManagement.Wpf.csproj" />
     <Project Path="pertemuan-5/StudentManagement.Avalonia/StudentManagement.Avalonia.csproj" />
   </Folder>
+  <Folder Name="/Pertemuan 6/">
+    <Project Path="pertemuan-6/StudentRegistration/StudentRegistration.csproj" />
+    <Project Path="pertemuan-6/StudentRegistration.Avalonia/StudentRegistration.Avalonia.csproj" />
+  </Folder>
 </Solution>

@@ -1,0 +1,35 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="StudentRegistration.Avalonia.MainWindow"
+        Title="Student Registration"
+        Width="1240" Height="520"
+        Background="White">
+    <Grid Margin="20" RowDefinitions="Auto,*,Auto">
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,15">
+            <TextBlock Text="Student Registration" FontSize="26" FontWeight="Bold" VerticalAlignment="Center"/>
+            <Button x:Name="RefreshButton" Content="Refresh" Width="100" Margin="30,0,0,0"
+                    HorizontalContentAlignment="Center" Click="RefreshButton_Click"/>
+        </StackPanel>
+
+        <DataGrid x:Name="StudentDataGrid" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True"
+                  GridLinesVisibility="All" BorderThickness="1" BorderBrush="#BDBDBD">
+            <DataGrid.Styles>
+                <Style Selector="DataGridCell">
+                    <Setter Property="FontSize" Value="13"/>
+                </Style>
+            </DataGrid.Styles>
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding StudentId}" Width="Auto"/>
+                <DataGridTextColumn Header="NIM" Binding="{Binding NIM}" Width="Auto"/>
+                <DataGridTextColumn Header="Nama" Binding="{Binding Name}" Width="Auto"/>
+                <DataGridTextColumn Header="Program Studi" Binding="{Binding ProgramName}" Width="Auto"/>
+                <DataGridTextColumn Header="Tanggal Lahir" Binding="{Binding BirthDate}" Width="Auto"/>
+                <DataGridTextColumn Header="No. Telepon" Binding="{Binding PhoneNumber}" Width="Auto"/>
+                <DataGridTextColumn Header="Alamat" Binding="{Binding Address}" Width="*"/>
+                <DataGridTextColumn Header="Dibuat" Binding="{Binding CreatedAt}" Width="Auto"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <TextBlock x:Name="TotalStudentsTextBlock" Grid.Row="2" Margin="0,12,0,0" FontSize="14" Text="Total Mahasiswa: -"/>
+    </Grid>
+</Window>
